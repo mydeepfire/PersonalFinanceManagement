@@ -1,0 +1,24 @@
+# Compiled class files and Maven build output
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Runtime user data and exported reports
+data/
+*.dat
+*.json
+*.csv
+report*.txt
+
+# OS generated files
+.DS_Store
+Thumbs.db
